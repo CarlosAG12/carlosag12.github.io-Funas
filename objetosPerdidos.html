@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Objetos perdidos</title>
+    <link
+      rel="icon"
+      href="src/images/597949327_17878581117441608_1224914637689594730_n.jpg"
+    />
+    <link rel="stylesheet" href="src/style.css" />
+    <link rel="stylesheet" href="src/objPerdidos.css" />
+  </head>
+  <body>
+    <header>
+      <section class="section-nav">
+        <nav class="navegar-header">
+          <div class="div-izquierdo-nav">
+            <a href="index.html#inicio">Inicio</a>
+            <a href="emprendimientos.html">Emprendimientos Ean</a>
+            <a href="index.html#informacion">Sufriste Acoso?</a>
+          </div>
+          <div class="div-derecho-nav">
+            <a href="#inicio">
+              <h1>Objetos Perdidos</h1>
+            </a>
+          </div>
+        </nav>
+      </section>
+    </header>
+    <main id="inicio" >
+        <section class="objetos-perdidos">
+            <h2 class="titulo-img"></h2>
+              <div class="contendor-publicaciones">
+                    <div class="preview-imagen">
+                        <img id="imagenPrewiew" alt="Vista previa de la imagen"/>
+                    </div>
+                    <div class="info-objeto">
+                        <input type="file" name="imagenInput" id="imageInput" accept="image/*"/ >
+                        <input type="text" name="titulo" id="titulo" placeholder="Ingresa el titulo de la img" >
+                        <textarea placeholder="Descrube el objeto" ></textarea>
+                        <button id="btn-publicar" >Publicar</button>
+                    </div>
+                </div>
+              </div>
+
+              <div class="div-btn">
+                  <button class="btn-subir-img">
+                      Subir Imagen
+                  </button>
+        </section>
+    </main>
+    <footer>
+      <p>©Todos los derechos reservados <strong>Carlos Acosta</strong></p>
+    </footer>
+    <script type="module" src="src/subidaImg.js"></script>
+  </body>
+</html>

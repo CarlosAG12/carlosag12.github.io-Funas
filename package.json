@@ -1,6 +1,6 @@
 {
   "dependencies": {
-    "express": "^5.2.1",
+    "firebase": "^12.8.0",
     "live-server": "^1.2.2"
   },
   "name": "paginabetaean",
@@ -11,7 +11,15 @@
     "test": "echo \"Error: no test specified\" && exit 1",
     "dev": "live-server"
   },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/CarlosAG12/carlosag12.github.io-Funas.git"
+  },
   "keywords": [],
   "author": "",
-  "license": "ISC"
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/CarlosAG12/carlosag12.github.io-Funas/issues"
+  },
+  "homepage": "https://github.com/CarlosAG12/carlosag12.github.io-Funas#readme"
 }

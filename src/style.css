@@ -55,7 +55,7 @@ h1, h2, h3, .titulo {
 /* Estilos de los enlaces del nav  */
 .nav-principal a{
     text-decoration: none;
-    color: #3e6e44;
+    color: #3a8043;
     font-size: 18px;
     font-weight: 600;
     transition: all 0.3s ease-in-out;

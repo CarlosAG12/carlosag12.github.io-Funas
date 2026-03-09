@@ -1,0 +1,120 @@
+@keyframes animacion-img{
+    0%{transform: translateY(0px);}
+    25%{transform: translateY(-5px);}
+    50%{transform: translateY(0px);}
+    75%{transform: translateY(5px);}
+    100%{transform: translateY(0px);}
+
+}
+
+.contenedor-titulo{
+    display: flex;
+    
+    width: 100%;
+    min-height: 60px;
+    background-color: rgba(14, 12, 12, 0.342);
+    gap: 20px;
+    padding: 16px;
+}
+.nav-header{
+    display: flex;
+    width: 100%;
+}
+.div-izquierdo-nav{
+    display: flex;
+    justify-content: start;
+    align-items: center;
+    flex: 1;
+    gap: 20px;
+}
+.div-derecho-nav{
+    display: flex;
+    justify-content: end;
+    flex: 1;
+}
+.nav-header a{
+    text-decoration: none;
+    color: #3a8043;
+    font-size: 18px;
+    font-weight: 600;
+    transition: all 0.3s ease-in-out;
+    position: relative;
+}
+.nav-header a::before{
+    content: "";
+    position: absolute;
+    top: 100%;
+    width: 100%;
+    height: 2px;
+
+    background-color: #56bd52;
+    box-shadow: 0px 0px 20px #2cc240;
+    transform: scale(0);
+    transition: transform 0.3s ease-in-out;
+}
+.nav-header a:hover{
+    color: #9fe446cb;
+}
+.nav-header a:hover::before{
+    transform: scale(1);
+}
+.contendor-main{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 24px;
+    padding: 26px;
+    width: 80vw;
+    margin-top: 10px;
+}
+.tarjeta-emprendimiento{
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    padding: 16px;
+    color: #4cbd5b;
+    background-color: #151515;
+    border-radius: 12px;
+    width: 100%;
+    height: auto;
+    align-self: stretch;
+    box-shadow: 0px 0px 10px #0f0f0f;
+    z-index: 1000;
+}
+img{
+    width: 250px;
+    height: 250px;
+    border-radius: 30px;
+}
+
+.tarjeta-emprendimiento:hover{
+    animation-name: animacion-img;
+    animation-duration: 0.5s;
+    animation-timing-function: ease-in-out;
+}
+
+.tarjeta-emprendimiento p{
+    word-wrap: break-word;
+    overflow-wrap: break-word;
+    hyphens: auto;
+    
+    font-size: 18px;
+    font-weight: 600;
+}
+.contendor-main-padre{
+    display: grid;
+    width: 100%;
+    place-items: center;
+}
+.contendor-main-padre h1{
+    padding: 26px;
+    text-shadow: 0px 0px 10px #3d85528f;
+}
+.precio-del-negocio{
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    font-size: 20px;
+    font-weight: 800;
+}

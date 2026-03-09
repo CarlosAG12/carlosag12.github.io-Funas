@@ -1,0 +1,107 @@
+.section-nav{
+    display: flex;
+    
+    width: 100%;
+    min-height: 60px;
+    background-color: rgba(14, 12, 12, 0.342);
+    gap: 20px;
+    padding: 16px;
+}
+.navegar-header{
+    display: flex;
+    width: 100%;
+}
+.div-izquierdo-nav{
+    display: flex;
+    justify-content: start;
+    align-items: center;
+    gap: 20px;
+    flex: 1;
+}
+.div-derecho-nav{
+    display: flex;
+
+    justify-content: end;
+    align-items: center;
+    flex: 1;
+}
+
+.navegar-header a{
+    text-decoration: none;
+    color: #3a8043;
+    font-size: 18px;
+    font-weight: 600;
+    transition: all 0.3s ease-in-out;
+    position: relative;
+}
+.navegar-header a::before{
+    content: "";
+    position: absolute;
+    top: 100%;
+    width: 100%;
+    height: 2px;
+
+    background-color: #56bd52;
+    box-shadow: 0px 0px 20px #2cc240;
+    transform: scale(0);
+    transition: transform 0.3s ease-in-out;
+}
+.navegar-header a:hover{
+    color: #9fe446cb;
+}
+.navegar-header a:hover::before{
+    transform: scale(1);
+}.objetos-perdidos {
+  padding: 40px;
+}
+.objetos-perdidos{
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    width: 100%;
+    height: 100%;
+}
+.contenedor-publicacion {
+  display: grid;
+  grid-template-columns: 250px 1fr;
+  gap: 20px;
+  align-items: start;
+}
+
+.preview-imagen {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    justify-content: center;
+
+    
+    width: 250px;
+    height: 250px;
+    
+    border: 2px solid #4cbd5b;
+    align-items: center;
+    overflow: hidden;
+    border-radius: 12px;
+    gap: 24px;
+}
+
+.preview-imagen img {
+  width: 100%;
+  height: 100%;
+  display: none;
+}
+.div-btn{
+    display: flex;
+    justify-content: center;
+    align-items: end;
+    gap: 10px;
+    flex: 1;
+}
+.btn-subir-img{
+    padding: 10px 20px;
+    background-color: #4cbd5b;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
